@@ -20,7 +20,7 @@ pip install -U numpy==1.26.4 # or pin numpy <= 1.26.4 before reinstalling pytorc
 * images need to be size == 0 (mod 8)
 * larger images need more than 24G of RAM - device is not controllable in gradio
 
-## Prompt does nothings - see nasone
+## Adding a prompt does nothing - see nasone
 
 * TODO preprocess all images that will be run with 
 ```python
